@@ -1,6 +1,7 @@
 # University Information System
 
 Лабораторная работа №10 - UML-моделирование и реинжиниринг программного обеспечения.
+Ссылка на репозиторий - https://github.com/exzoe/UniversityInformationSystem
 
 ## О проекте
 
